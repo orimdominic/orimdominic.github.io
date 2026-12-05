@@ -18,12 +18,13 @@ I have not been writing here for the past few months, but I have been publishing
 
 ## freeCodeCamp
 
-I've been writing on [freeCodeCamp](https://www.freecodecamp.org/news/author/orimdominic/) and I've gotten huge successes because of the platform. At the time of this writing, all my eleven articles have gotten more than twenty-five thousand views since late 2024.
+I've been writing on [freeCodeCamp](https://www.freecodecamp.org/news/author/orimdominic/) and I've gotten huge successes on the platform. At the time of this writing, all my eleven articles have gotten more than twenty-five thousand views since late 2024.
 
 ![Orim Dominic freeCodeCamp guest author analytics](../images/orim-dominic-freecodecamp-author-analytics.png)
 
 Majority of these articles rank in the top five results on Google Search and have been referenced in answers by AI agents. Here are a couple of articles you may find interesting:
 
+- [How to Deploy Genkit apps on Cloudflare Workers](https://www.freecodecamp.org/news/deploy-genkit-apps-on-cloudflare-workers/)
 - [How to Create Dynamic Emails in Go with React Email](https://www.freecodecamp.org/news/how-to-create-dynamic-emails-in-go-with-react-email/)
 - [How to Build a Voice-Powered AI Application with the Web Speech API](https://www.freecodecamp.org/news/how-to-build-a-voice-powered-ai-application-with-the-web-speech-api/)
 - [How to Create REST API Documentation in Node.js Using Scalar](https://www.freecodecamp.org/news/rest-api-documentation-with-scalar/)
